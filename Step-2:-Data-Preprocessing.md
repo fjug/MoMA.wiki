@@ -9,12 +9,11 @@ After the raw data is registered it must be prepared for tracking. This mostly m
 
 ## Using `mmpreprocess`
 
-Download mmpreprocess_0.9.jar.
+Download [mmpreprocess_0.9.jar](https://db.tt/XvsPdWCt).
+Download [utility bash script](https://db.tt/cpZjwHTU).
 
-NB: mmpreprocess (standalone) requires version 1.7 or higher of the Java Runtime Environment.
+*Note:* mmpreprocess requires version 1.7 or higher of the Java Runtime Environment.
 
-Download utility bash script.
-
-Example launch line (using utility bash script):
+#### Example launch line (using the utility bash script):
 
 `mmpreprocess -i /absolute/folder/name/20150408_glu_pos0_preproc_ready/ -c 2`
