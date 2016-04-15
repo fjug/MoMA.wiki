@@ -18,4 +18,4 @@ The ImageJ-plugin [StackReg](http://bigwww.epfl.ch/thevenaz/stackreg/) by Philip
   * Registration will only be performed on the channel index of the reference image. All other channels will be 
     transformed according to the computed registration on the reference channel.
 
-*Disclaimer:* we did only test 'HyperStackReg' with 16bit multi-channel images. If you happen to find a bug or see that also other image types work well... please let us know!
+*Disclaimer:* we did only test 'HyperStackReg' with 16bit multi-channel images. If you happen to find a bug or see that also other image types work well... please [let us know](mailto:jug@mpi-cbg.de)!
