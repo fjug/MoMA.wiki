@@ -1,8 +1,8 @@
 # Tracking and Curating a Dataset
 
-**Download MoMA**
+**Download MoMA** (MoMA will be available soon)
 
-Version history...
+<!-- Version history... -->
 
 We recommend to install either the Java 8 Runtime Environment OR Development Kit:
 [Download Java 8 for Mac](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) (Development Kit)
