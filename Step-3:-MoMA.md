@@ -29,7 +29,7 @@ To be written... by you maybe?
 
 | Shortcut | Function                        | Shortcut          | Function                        |
 |----------|---------------------------------|-------------------|---------------------------------|
-| *click*  | Force segment / assignment.     | shift+<click>     | Hide all assignments below mouse. (Available in AssignmentView.) |
-| ctrl+*click* | Avoid segment / assignment. | <right-click>     | Show all hidden assignments. (Available in AssignmentView.) |
-| *click*+drag | Filter by min/max cost. (Available in AssignmentView.) | <double-click> | Enter min/max cost via textboxes. (Available in AssignmentView.) |
+| *click*  | Force segment / assignment.     | shift+*click*     | Hide all assignments below mouse. (Available in AssignmentView.) |
+| ctrl+*click* | Avoid segment / assignment. | *right-click*     | Show all hidden assignments. (Available in AssignmentView.) |
+| *click*+drag | Filter by min/max cost. (Available in AssignmentView.) | *double-click* | Enter min/max cost via textboxes. (Available in AssignmentView.) |
 | shift+ctrl+*click* | Prune tracking starting at segment. |     |                                 |
