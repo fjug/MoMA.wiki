@@ -4,27 +4,20 @@ We expect you have image data acquired with your Mother Machine. If a single tim
 ![example raw image](https://github.com/fjug/MoMA/wiki/images/example_raw_frame_SMALL.png)
 
 For a given image sequence of this kind, each growth channel is analyzed independently. For that matter we need to align the growth channels vertically, determine their precise locations, and crop them out of the original data. The sum of these steps we call the 'Preprocessing'.
+The output of this step will be a sequence of image stacks, each containing all available time points and channels for one of the GrowthLines.
+
 
 # Prerequisites
-- `mmpreprocess` (with its location specified in your PATH, as well as the necessary MMPRE_HOME environment variable)
-- `xvfb-run` (this is only required if you plan to run the preprocessing on a cluster) 
-- copy the `moma_preproc` script to the `Preprocessing` folder and make it executable (`chmod +x moma_preproc`)
-
-# Data Preprocessing
-
-After the raw data is registered it must be prepared for tracking. This mostly means to rotate raw images to be perfectly level, remove uneven background (not done in fluorescent channels), and to detect and extract all GrowthLines. The output is a sequence of image stacks, each containing all available time points and channels for one of the GrowthLines.
-
-*Note:* in order for the preprocessing to work, be sure that your dataset is sound with respect to the following requirements:
-  * The images are rotated such that the central channel  (main channel) is on top.
-  * The images are cropped such that the first truly bright area in each pixel column is the central channel (main channel).
-  * All GrowthLines are visible in all time points (GrowthLines are not drifting in or out over time!).
-
-## Using `mmpreprocess`
-
 Download [mmpreprocess_0.9.jar](https://db.tt/XvsPdWCt).<br>
 Download [utility bash script](https://db.tt/cpZjwHTU).
-
 *Note:* mmpreprocess requires version 1.7 or higher of the Java Runtime Environment.
+
+- `mmpreprocess` downloaded and executable on your computer (PATH variable extended so you can run it from everywhere; environment variable MMPRE_HOME needs to point to the location you've downloaded the jar file to.)
+- The images are rotated such that the central channel  (main channel) is on top.
+- The images are cropped such that the first truly bright area in each pixel column is the central channel (main channel).
+- All GrowthLines are visible in all time points (GrowthLines are not drifting in or out over time!).
+- `xvfb-run` installed (this is **only** required if you plan to run the preprocessing on a cluster)  
+- copy the `moma_preproc` script to the `Preprocessing` folder and make it executable (`chmod +x moma_preproc`)
 
 #### Example launch line (using the utility bash script):
 
