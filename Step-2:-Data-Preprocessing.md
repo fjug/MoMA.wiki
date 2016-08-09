@@ -29,10 +29,7 @@ Download [utility bash script](https://db.tt/cpZjwHTU).
 1. run the `moma_preproc` bash script from the command line with the appropriate arguments, for instance:
 `moma_preproc -i raw_image_path -o output_folder -p pos_name -x roi_path -r 180`
 
-
-
-# Some potentially useful technical details
-
+## Some technical details
 Before cutting growth channels, several setup-dependent steps must be run in ImageJ/Fiji:
 
 -   load raw images using Bio-formats
