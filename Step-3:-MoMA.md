@@ -1,15 +1,17 @@
 # Tracking and Curating a Dataset
 
-**Download MoMA** (MoMA will be available soon)
+## [**Download MoMA**](https://db.tt/z2NjPVou)
 
 <!-- Version history... -->
 
-We recommend to install either the Java 8 Runtime Environment OR Development Kit:
-[Download Java 8 for Mac](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) (Development Kit)
-[Download Java 8 for Mac](http://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html) (Runtime Environment)
+MoMA is written in Java and can be run from MacOS, LINUX, and Windows operating systems. 
 
-MoMA is written in Java. We suggest to use a small [utility bash script to start MoMA](https://db.tt/CXQIuryL) from a terminal.
-The given example script expects you to set a environment variable MM_HOME that needs to point to a folder of your choice. MM_HOME is used by MoMA to store settings or dump error logs.
+We recommend you to install either the Java 8 Runtime Environment OR Java 8 Development Kit:
+ * [Download Java 8 for Mac](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) (Development Kit)
+ * [Download Java 8 for Mac](http://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html) (Runtime Environment)
+
+To simplify starting MoMA we offer you a small [utility bash script](https://db.tt/CXQIuryL) which runs from within any terminal window (on Mac and LINUX).
+The given example script expects you to set a environment variable `MM_HOME` that needs to point to the folder your downloaded MoMA to. This folder is then used by MoMA to store settings or dump error logs.
 
 ## Basic Functionality
 
