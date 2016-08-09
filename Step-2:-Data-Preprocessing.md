@@ -1,4 +1,11 @@
-# Data Preprocessing (find and crop growth channels)
+# Overview
+We expect you have image data acquired with your Mother Machine. If a single time point looks anything like the sample image below and the individual frames of you image sequence are well aligned (registered), we are in business.
+
+![example raw image](https://github.com/fjug/MoMA/wiki/images/example_raw_frame_SMALL.png)
+
+For a given image sequence of this kind, each growth channel is analyzed independently. For that matter we need to align the growth channels vertically, determine their precise locations, and crop them out of the original data. The sum of these steps we call the 'Preprocessing'.
+
+# Data Preprocessing
 
 After the raw data is registered it must be prepared for tracking. This mostly means to rotate raw images to be perfectly level, remove uneven background (not done in fluorescent channels), and to detect and extract all GrowthLines. The output is a sequence of image stacks, each containing all available time points and channels for one of the GrowthLines.
 
