@@ -1,21 +1,26 @@
 # The Registration Procedure
 
-Countless registration modules exist, and we did not intend to add yet another one. Still, the task is to register a Hyperstack (XYCT) such that one of the existing channels is used for registration and all other channels get transformed according to the computed transformation.
+Countless registration modules exist, and we encourage you to use any tool that works well for you. 
+The aim is to register your RAW data as it comes form the microscope. This step is mostly needed if you image multiple positions and the stage does not reposition perfectly.
+
+Put differently, the problem usually is to register the time points of a loaded Hyperstack (XYCT), such that one of the existing channels is used for registration and all other channels get transformed accordingly.
 
 The ImageJ-plugin [StackReg](http://bigwww.epfl.ch/thevenaz/stackreg/) by Philippe Thévenaz and Michael Unser turned out to work perfectly fine, except that it cannot register Hyperstacks. Therefore we made the necessary modifications.
 
-[Download the ImageJ/Fiji plugin here.](https://www.dropbox.com/s/u1q0subrf02d9hh/HyperStackReg_-1.0.0.jar?dl=0)
+We would kindly ask you to give credit to the original authors.
+
+### Installation of HyperStackReg
+  * [Download the ImageJ/Fiji plugin here.](https://www.dropbox.com/s/u1q0subrf02d9hh/HyperStackReg_-1.0.0.jar?dl=0)
+  * As for Fiji plugins in general, simply copy the downloaded JAR file in the `plugins` folder inside the Fiji folder. (On Mac systems you can look inside 'Fiji.app' by right clicking an selecting 'Show Package Contents'.
 
 ## How To Use HyperStackReg
-
-  * Open your data as HyperStack.
-  * Navigate to any image plane and start the plugin. The 2d image slice visible when the plugin is launched will be 
-    used as initial reference for registration.
+  * Open your data in Fiji (as a HyperStack, meaning that you can scroll through time and channels with two separate sliders).
+  * Navigate to any channel and time point you want and start the plugin. The visible image slice when the plugin is launched will be used as initial reference for registration.
     - If you have a virtual stack opened the plugin will ask you for a place on your disk and save all registered 
       slices to this folder.
-    - The checkbox 'floating target' which is checked by default causes the target frame to always be the last source 
-      frame. Otherwise all slices will be registered to the same, currently shown slice.
+    - The checkbox 'floating target', which is checked by default, causes the target frame to always be the last source 
+      frame. Otherwise all slices will be registered to the same, initially shown slice.
   * Registration will only be performed on the channel index of the reference image. All other channels will be 
-    transformed according to the computed registration on the reference channel.
+    transformed according to the computed registration on the initially selected reference channel.
 
 *Disclaimer:* we did only test 'HyperStackReg' with 16bit multi-channel images. If you happen to find a bug or see that also other image types work well... please [let us know](mailto:jug@mpi-cbg.de)!
