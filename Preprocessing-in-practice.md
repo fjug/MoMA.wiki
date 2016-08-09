@@ -1,10 +1,14 @@
 # Overview
-For a given experiment, each position is analysed independently. A bash script is executed with the relevant arguments to run the preprocessing.
+We expect you have image data acquired with your Mother Machine. If a single time point looks anything like the sample image below we are in business.
+
+![example raw image](https://github.com/fjug/MoMA/wiki/images/example_raw_frame_SMALL.png)
+
+For a given image sequence of this king, each growth channel is analyzed independently. For that matter we need to align the growth channels vertically, determine their precise locations, and crop them out of the original data. The sum of these steps we call the 'Preprocessing'.
 
 # Prerequisites
-- Fiji with the HyperStackReg plugin installed (simply copy HyperStackReg.jar to the plugins/ directory inside Fiji's directory). A link to the executable named `fiji` must be found in your PATH. NB: we recommend using a dedicated fiji version and update it with caution (breaking changes used to be regularly introduced in automatic Fiji updates).
+- Fiji with the HyperStackReg plugin installed (see Step 1 for installation details).
 - `mmpreprocess` (with its location specified in your PATH, as well as the necessary MMPRE_HOME environment variable)
-- `xvfb-run` (only to run from the command line; ) 
+- `xvfb-run` (this is only required if you plan to run the preprocessing on a cluster) 
 - copy the `moma_preproc` script to the `Preprocessing` folder and make it executable (`chmod +x moma_preproc`)
 
 # Step by step 
