@@ -8,9 +8,9 @@ The output of this step will be a sequence of image stacks, each containing all 
 
 
 # Prerequisites
-Download [moma-preprocess_0.9.jar](jars/moma-preprocess_0.9.jar).<br>
+Download [moma_preprocess_0.9.jar](jars/moma_preprocess_0.9.jar).<br>
 Download [utility bash script](scripts/moma_preprocess).
-*Note:* `mona-preprocess` requires version 1.7 or higher of the Java Runtime Environment.
+*Note:* `mona_preprocess` requires version 1.7 or higher of the Java Runtime Environment.
 
 - `moma_preprocess` downloaded and executable on your computer (PATH variable extended so you can run it from everywhere; environment variable MOMA_HOME needs to point to the location you've downloaded the jar file to.)
 - The images need to be rotated such that the central channel (main channel) is on top.
