@@ -13,11 +13,11 @@ Download [utility bash script](https://db.tt/cpZjwHTU).
 *Note:* mmpreprocess requires version 1.7 or higher of the Java Runtime Environment.
 
 - `mmpreprocess` downloaded and executable on your computer (PATH variable extended so you can run it from everywhere; environment variable MMPRE_HOME needs to point to the location you've downloaded the jar file to.)
-- The images are rotated such that the central channel  (main channel) is on top.
-- The images are cropped such that the first truly bright area in each pixel column is the central channel (main channel).
-- All growth channels are visible in all time points (growth channels are not drifting in or out over time!).
-- `xvfb-run` installed (this is **only** required if you plan to run the preprocessing on a cluster)  
-- copy the `moma_preproc` script to the `Preprocessing` folder and make it executable (`chmod +x moma_preproc`)
+- The images need to be rotated such that the central channel (main channel) is on top.
+- To ensure perfect results, images need to be cropped such that the main channel is the uppermost bright object in the image. (See the example image above as an example.)
+- All growth channels need to be visible in all time points (growth channels are not drifting in or out of the field of view over time!).
+- In case you want to run the preprocessing pipeline on a cluster: `xvfb-run` needs to be installed there.  
+- The `moma_preproc` script needs to be copied to the `preprocessing` folder. It has to be made executable (`chmod +x moma_preproc`).
 
 #### Example launch line (using the utility bash script):
 
