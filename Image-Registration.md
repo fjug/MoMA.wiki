@@ -8,7 +8,7 @@ The ImageJ-plugin [StackReg](http://bigwww.epfl.ch/thevenaz/stackreg/) by Philip
 We would kindly ask you to give credit to the original authors.
 
 ### Installation of HyperStackReg
-  * [Download the ImageJ/Fiji plugin here.](https://www.dropbox.com/s/u1q0subrf02d9hh/HyperStackReg_-1.0.0.jar?dl=0)
+  * [Download the ImageJ/Fiji plugin here.](plugins/HyperStackReg_-1.0.0.jar)
   * As for Fiji plugins in general, simply copy the downloaded JAR file in the `plugins` folder inside the Fiji folder. (On Mac systems you can look inside 'Fiji.app' by right clicking an selecting 'Show Package Contents'.
 
 ## How To Use HyperStackReg

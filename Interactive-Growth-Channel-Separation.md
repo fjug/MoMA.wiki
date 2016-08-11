@@ -1,5 +1,5 @@
 # Overview
-We expect you have image data acquired with your Mother Machine. If a single time point looks anything like the sample image below and the individual frames of you image sequence are well aligned ([registered](https://github.com/fjug/MoMA/wiki/Step-1:-Image-Registration)), we are in business.
+We expect you have image data acquired with your Mother Machine. If a single time point looks anything like the sample image below and the individual frames of you image sequence are well aligned ([registered](Image Registration)), we are in business.
 
 ![example raw image](https://github.com/fjug/MoMA/wiki/images/example_raw_frame_SMALL.png)
 
