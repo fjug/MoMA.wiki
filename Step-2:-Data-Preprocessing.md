@@ -14,7 +14,7 @@ Download [utility bash script](https://db.tt/cpZjwHTU).
 
 - `mmpreprocess` downloaded and executable on your computer (PATH variable extended so you can run it from everywhere; environment variable MMPRE_HOME needs to point to the location you've downloaded the jar file to.)
 - The images need to be rotated such that the central channel (main channel) is on top.
-- To ensure perfect results, images need to be cropped such that the main channel is the uppermost bright object in the image. (See the example image above as an example.)
+- To ensure perfect results, images need to be cropped such that the edge of the main channel is the uppermost bright object in the image. (See the example image above as an example.)
 - All growth channels need to be visible in all time points (growth channels are not drifting in or out of the field of view over time!).
 - In case you want to run the preprocessing pipeline on a cluster: `xvfb-run` needs to be installed there.  
 - The `moma_preproc` script needs to be copied to the `preprocessing` folder. It has to be made executable (`chmod +x moma_preproc`).
