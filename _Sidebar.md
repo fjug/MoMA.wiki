@@ -10,7 +10,7 @@
 
 2. [**MoMA**](MoMA)
 
-3. [Post-processing](Post-rocessing)
+3. [Post-processing](Post-processing)
 
 **Supplements**
 
