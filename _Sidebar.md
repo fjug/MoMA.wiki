@@ -1,6 +1,7 @@
 [Home](Home)
 
-**Manual**
+**User Manual**
+
 1. Preprocessing
   1. [Image Registration](Image Registration)
   1. Data Preparation
