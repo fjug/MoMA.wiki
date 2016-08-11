@@ -1,5 +1,3 @@
-# The Registration Procedure
-
 Countless registration modules exist, and we encourage you to use any tool that works well for you. 
 The aim is to register your RAW data as it comes form the microscope. This step is mostly needed if you image multiple positions and the stage does not reposition perfectly.
 
