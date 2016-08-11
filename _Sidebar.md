@@ -2,7 +2,7 @@
 
 **User Manual**
 
-1. Preprocessing
+1. [Pre-processing](Pre-processing)
   1. [Image Registration](Image Registration)
   1. Data Preparation
     1. [Interactive](Interactive Growth Channel Separation)
@@ -10,7 +10,7 @@
 
 2. [**MoMA**](MoMA)
 
-3. [Post Processing](Post Processing)
+3. [Post-processing](Post-rocessing)
 
 **Supplements**
 
