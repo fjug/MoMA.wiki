@@ -8,11 +8,11 @@ The output of this step will be a sequence of image stacks, each containing all 
 
 
 # Prerequisites
-Download [mmpreprocess_0.9.jar](https://db.tt/XvsPdWCt).<br>
-Download [utility bash script](https://db.tt/cpZjwHTU).
-*Note:* mmpreprocess requires version 1.7 or higher of the Java Runtime Environment.
+Download [moma-preprocess_0.9.jar](jars/moma-preprocess_0.9.jar).<br>
+Download [utility bash script](scripts/moma_preprocess).
+*Note:* `mona-preprocess` requires version 1.7 or higher of the Java Runtime Environment.
 
-- `mmpreprocess` downloaded and executable on your computer (PATH variable extended so you can run it from everywhere; environment variable MMPRE_HOME needs to point to the location you've downloaded the jar file to.)
+- `moma_preprocess` downloaded and executable on your computer (PATH variable extended so you can run it from everywhere; environment variable MOMA_HOME needs to point to the location you've downloaded the jar file to.)
 - The images need to be rotated such that the central channel (main channel) is on top.
 - To ensure perfect results, images need to be cropped such that the edge of the main channel is the uppermost bright object in the image. (See the example image above as an example.)
 - All growth channels need to be visible in all time points (growth channels are not drifting in or out of the field of view over time!).
@@ -21,7 +21,7 @@ Download [utility bash script](https://db.tt/cpZjwHTU).
 
 #### Example launch line (using the utility bash script):
 
-`mmpreprocess -i /absolute/folder/name/20150408_glu_pos0_preproc_ready/ -c 2`
+`moma_preprocess -i /absolute/folder/name/20150408_glu_pos0_preproc_ready/ -c 2`
 
 # Step by step 
 
