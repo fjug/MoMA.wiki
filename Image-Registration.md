@@ -1,17 +1,16 @@
-Countless registration modules exist, and we encourage you to use any tool that works well for you. 
-The aim is to register your RAW data as it comes form the microscope. This step is mostly needed if you image multiple positions and the stage does not reposition perfectly.
-
+While acquiring multiple positions in parallel, the microscope stage does not reposition perfectly which introduces some jitter in the consecutive frames at a given position. The aim of image registration is to align a series of frames taken from your raw data as it comes from the microscope. 
 Put differently, the problem usually is to register the time points of a loaded Hyperstack (XYCT), such that one of the existing channels is used for registration and all other channels get transformed accordingly.
 
+Countless registration modules exist, and we encourage you to use any tool that works well for you. 
 The ImageJ-plugin [StackReg](http://bigwww.epfl.ch/thevenaz/stackreg/) by Philippe Thévenaz and Michael Unser turned out to work perfectly fine, except that it cannot register Hyperstacks. Therefore we made the necessary modifications.
 
 We would kindly ask you to give credit to the original authors.
 
-### Installation of HyperStackReg
+# Installation of HyperStackReg
   * [Download the ImageJ/Fiji plugin here.](plugins/HyperStackReg_-1.0.0.jar)
   * As for Fiji plugins in general, simply copy the downloaded JAR file in the `plugins` folder inside the Fiji folder. (On Mac systems you can look inside 'Fiji.app' by right clicking an selecting 'Show Package Contents'.
 
-## How To Use HyperStackReg
+# How to use HyperStackReg
   * Open your data in Fiji (as a HyperStack, meaning that you can scroll through time and channels with two separate sliders).
   * Navigate to any channel and time point you want and start the plugin. The visible image slice when the plugin is launched will be used as initial reference for registration.
     - If you have a virtual stack opened the plugin will ask you for a place on your disk and save all registered 
