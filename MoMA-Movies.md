@@ -1,2 +1,2 @@
-# Introducing the User Interface and Basic Proofreading
+# User Interface and Basic Usage
  * [Supplementary Movie 1](movies/MoMA_OverviewAndEditing.mp4)
