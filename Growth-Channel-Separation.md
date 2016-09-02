@@ -4,8 +4,8 @@ Because each growth channel is analyzed independently in MoMA, a raw sequence of
 
 For that matter we need to align the growth channels vertically, determine their precise locations, and crop them out of the original data. We provide a standalone Java program `moma_preprocess` serving this purpose.
 
-Download [moma_preprocess_0.9.jar](jars/moma_preprocess_0.9.jar). \
-Download [utility bash script](scripts/moma_preprocess) `moma_preprocess`. \
+Download [moma_preprocess_0.9.jar](jars/moma_preprocess_0.9.jar).  
+Download [utility bash script](scripts/moma_preprocess) `moma_preprocess`.  
 *Note:* `moma_preprocess` requires version 1.7 or higher of the Java Runtime Environment.
 
 
