@@ -4,8 +4,8 @@ For a given experiment, each position is analysed independently. At first, an Im
 
 A bash script is executed with the relevant arguments to run all preprocessing steps.
 
-Download the ImageJ-macro [`moma_pre_cli.ijm`](xxx). \
-Download the bash script for automated preprocessing [`moma_pre_cli`](xxx).
+Download the ImageJ-macro [`moma_pre_cli.ijm`](macros/moma_pre_cli.ijm). \
+Download the bash script for automated preprocessing [`moma_pre_cli`](scripts/moma_pre_cli).
 
 # Prerequisites
 
@@ -13,7 +13,7 @@ Download the bash script for automated preprocessing [`moma_pre_cli`](xxx).
 *NB: we recommend using a dedicated Fiji version and update it with caution (breaking changes used to be regularly introduced in automatic Fiji updates).*
 - `xvfb-run` installed (this is used to run Fiji from the command line). \
 *NB: normally `Xvfb` itself is installed as part of X11; the utility script `xvfb-run` should come along with it but can also be [downloaded](https://github.com/revnode/xvfb-run/blob/master/xvfb-run).*
-- [`moma_preprocess`](xxx) downloaded and executable on your computer
+- [`moma_preprocess`](Growth Channel Separation) downloaded and executable on your computer
 - `moma_pre_cli.ijm` downloaded
 - `moma_pre_cli` downloaded and executable on your computer (PATH variable extended so you can run it from everywhere). \
 *NB: You can edit it to specify the path to `moma_pre_cli.ijm` so that you don't have to specify this argument every time.*
