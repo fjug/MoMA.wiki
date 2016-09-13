@@ -14,5 +14,5 @@
 **Supplements**
 
 1. [Tutorial Movies](MoMA Movies)
-1. [Sample Datasets](Sample Datasets)
+1. [Sample Datasets](MoMA Datasets)
 1. [Related Publications](MoMA Publications)

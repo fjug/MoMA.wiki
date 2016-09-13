@@ -6,17 +6,18 @@ We recommend you to install either the Java 8 Runtime Environment OR Java 8 Deve
  * [Download Java 8 for Mac](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) (Development Kit)
  * [Download Java 8 for Mac](http://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html) (Runtime Environment)
 
-## [**Download MoMA**](https://db.tt/z2NjPVou)
-<!-- Version history... -->
+## [**Download MoMA**](jars/MoMA_0.9.6.jar)
 
-To simplify starting MoMA we offer you a small [utility bash script](https://db.tt/CXQIuryL) which runs from within any terminal window (on Mac and LINUX).
+Version history... 
+
+To simplify starting MoMA we offer you a small [utility bash script](scripts/moma) which runs from within any terminal window (on Mac and LINUX).
 The given example script expects you to set a environment variable `MM_HOME` that needs to point to the folder your downloaded MoMA to. This folder is then used by MoMA to store settings or dump error logs.
 
 XXX explain how to start MoMA...
 
 ## The MoMA user interface
 
-![MoMA main window](https://github.com/fjug/MoMA/wiki/images/MoMA_gui.png)
+![MoMA main window](images/MoMA_gui.png)
 
 After MoMA launches, you will see a similar window as the one depicted above. Main user interface elements are:
  * Three image viewers that (initially) show three consecutive time points.
@@ -56,3 +57,4 @@ In case you find a tracking error, you can conveniently interact with the found 
 | ctrl+*click* | Avoid segment / assignment. | *right-click*     | Show all hidden assignments. (Available in AssignmentView.) |
 | *click*+drag | Filter by min/max cost. (Available in AssignmentView.) | *double-click* | Enter min/max cost via textboxes. (Available in AssignmentView.) |
 | shift+ctrl+*click* | Prune tracking starting at segment. |     |                                 |
+
