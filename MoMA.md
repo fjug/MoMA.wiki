@@ -12,6 +12,8 @@ We recommend you to install either the Java 8 Runtime Environment OR Java 8 Deve
 To simplify starting MoMA we offer you a small [utility bash script](https://db.tt/CXQIuryL) which runs from within any terminal window (on Mac and LINUX).
 The given example script expects you to set a environment variable `MM_HOME` that needs to point to the folder your downloaded MoMA to. This folder is then used by MoMA to store settings or dump error logs.
 
+XXX explain how to start MoMA...
+
 ## The MoMA user interface
 
 ![MoMA main window](https://github.com/fjug/MoMA/wiki/images/MoMA_gui.png)
