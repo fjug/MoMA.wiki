@@ -8,6 +8,7 @@
   1. [Preprocessing From The Command Line](Preprocessing From The Command Line)
 
 2. [**MoMA**](MoMA)
+  2. [The Properties File](MoMA Properties)
 
 3. [Post-processing](Post-processing)
 
@@ -16,3 +17,7 @@
 1. [Tutorial Movies](MoMA Movies)
 1. [Sample Datasets](MoMA Datasets)
 1. [Related Publications](MoMA Publications)
+
+**Contributing**
+
+1. [Running MoMA from Source](Developing MoMA)
