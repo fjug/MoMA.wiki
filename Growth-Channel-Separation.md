@@ -10,7 +10,7 @@ Download [utility bash script](scripts/moma_preprocess) `moma_preprocess`.
 
 
 # Prerequisites
-- `moma_preprocess` downloaded and executable on your computer (PATH variable extended so you can run it from everywhere; environment variable MOMA_HOME needs to point to the location you've downloaded the jar file to.)
+- `moma_preprocess` downloaded and executable on your computer (PATH variable extended so you can run it from everywhere; environment variable MMPRE_HOME needs to point to the location you've downloaded the jar file to.)
 - file format and naming xxx
 - The images need to be rotated such that the central channel (main channel) is on top.
 - To ensure perfect results, images need to be cropped such that the edge of the main channel is the uppermost bright object in the image. <!-- (See the example image above as an example.) -->
