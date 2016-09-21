@@ -9,7 +9,7 @@ Download the bash script for automated preprocessing [`moma_pre_cli`](scripts/mo
 
 # Prerequisites
 
-- Fiji with the [HyperStackReg](Image Registration) plugin installed. A link to the executable named `fiji` must be found in your PATH.  
+- Fiji with the [HyperStackReg](Image Registration) plugin installed. A link named `fiji`, pointing to the ImageJ executable (e.g. `ImageJ-macosx`), must be found in your PATH.  You can create it using `ln -s ...` and need to ensure that the link file can be executed (`chmod +x ...`).
 *NB: we recommend using a dedicated Fiji version and update it with caution (breaking changes used to be regularly introduced in automatic Fiji updates).*
 - `xvfb-run` installed (this is used to run Fiji from the command line).  
 *NB: normally `Xvfb` itself is installed as part of X11; the utility script `xvfb-run` should come along with it but can also be [downloaded](https://github.com/revnode/xvfb-run/blob/master/xvfb-run).*
