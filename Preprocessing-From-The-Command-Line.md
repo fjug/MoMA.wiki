@@ -9,6 +9,8 @@ Download the bash script for automated preprocessing [`moma_pre_cli`](scripts/mo
 
 # Prerequisites
 
+NB: this workflow loads the entire dataset to RAM. Although this limits the size of datasets that can be analysed on personal computers, it is usually not an issue on servers…
+
 - Fiji with the [HyperStackReg](Image Registration) plugin installed. A link named `fiji`, pointing to the ImageJ executable (e.g. `ImageJ-macosx`), must be found in your PATH.  You can create it using `ln -s ...` and need to ensure that the link file can be executed (`chmod +x ...`).
 *NB: we recommend using a dedicated Fiji version and update it with caution (breaking changes used to be regularly introduced in automatic Fiji updates).*
 - `xvfb-run` installed (this is used to run Fiji from the command line).  
