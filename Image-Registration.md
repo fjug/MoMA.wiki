@@ -15,7 +15,7 @@ We would kindly ask you to give credit to the original authors.
   * Navigate to any channel and time point you want and start the plugin. The visible image slice when the plugin is launched will be used as initial reference for registration.
     - If you have a virtual stack opened the plugin will ask you for a place on your disk and save all registered 
       slices to this folder.
-    - The checkbox 'floating target', which is checked by default, causes the target frame to always be the last source 
+    - The checkbox 'sliding target', which is checked by default, causes the target frame to always be the last source 
       frame. Otherwise all slices will be registered to the same, initially shown slice.
   * Registration will only be performed on the channel index of the reference image. All other channels will be 
     transformed according to the computed registration on the initially selected reference channel.
