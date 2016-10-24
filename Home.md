@@ -8,8 +8,9 @@ We provide software for:
   * the cell **[segmentation and tracking](MoMA)** (this is MoMA itself).
   * data **[post-processing](Post-processing)** of MoMA's output.
 
-**[Installation guide](Installation guide)**
-**[Quick user guide](Quick user guide)**
+To get started, read our 
+* **[Installation guide](Installation guide)**
+* **[Quick user guide](Quick user guide)**
 
 
 
