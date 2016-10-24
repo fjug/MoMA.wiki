@@ -29,8 +29,17 @@ Use the _Export data_ button to finally save your analysis results. A dialog wil
 
 ![](https://github.com/fjug/MoMA/wiki/images/moma_export_data.png)
 
+When saving, you can change the output folder manually. It is recommmend to not do this, because if you keep the suggested output folder, MoMA can differentiate between growth channels which were processed already and which not. Thus, when you run the _MoMA pipeline_ plugin again, you will see a * marker behind all data sets which were analysed already.
+
 # Output data organisation
 MoMA generates inside the input folder a new folder structure representing the individual processing steps. The analysis result data is stored in the folder _3 analysed_ : 
+
+![](https://github.com/fjug/MoMA/wiki/images/moma_data_postprocessing.png)
+
+Further information on the structure of the analysis files can be found here:
+
+* [Post-processing](Post-processing)
+
 
 
 
