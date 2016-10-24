@@ -12,6 +12,12 @@ The images should furthermore look like this:
 Run MoMA from the Fiji menu entry Plugins > MoMA > MoMA pipeline. A dialog will open. Enter the folder location where the images are saved and furthermore the number of acquired color channels:
 ![](https://github.com/fjug/MoMA/wiki/images/moma_pipeline_config.png)
 
-MoMA will now preprocess the images. This means image registration between time frames and cutting the data set into pieces which will be listed and further processed afterwards. If there are any issues with these steps, look here for detailed information on registration and splitting (MMPreprocess)
+MoMA will now preprocess the images. This means image registration between time frames and extracting growth channels  which will be listed and further processed afterwards. If there are any issues with these steps, look here for detailed information on:
+* [](Image Registration) and 
+* [](Growth Channel Separation)
+
+
+
+
 
  
