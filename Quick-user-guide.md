@@ -6,7 +6,7 @@ Assuming you used your Microscope to acquire a series of images showing the moth
 ![](https://github.com/fjug/MoMA/wiki/images/moma_data_preparation.png)
 
 The images should furthermore look like this:
-![](https://github.com/fjug/MoMA/wiki/images/example_raw_frame_SMALL.png =300x)
+![](https://github.com/fjug/MoMA/wiki/images/example_raw_frame_SMALL.png)
 
 # Mother Machine Analysis
 Run MoMA from the Fiji menu entry Plugins > MoMA > MoMA pipeline. A dialog will open. Enter the folder location where the images are saved and furthermore the number of acquired color channels:
