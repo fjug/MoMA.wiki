@@ -13,8 +13,8 @@ Run MoMA from the Fiji menu entry Plugins > MoMA > MoMA pipeline. A dialog will 
 ![](https://github.com/fjug/MoMA/wiki/images/moma_pipeline_config.png)
 
 MoMA will now preprocess the images. This means image registration between time frames and extracting growth channels  which will be listed and further processed afterwards. If there are any issues with these steps, look here for detailed information on:
-* (Image Registration) and 
-* (Growth Channel Separation)
+* [Image Registration](Image Registration) and 
+* [Growth Channel Separation](Growth Channel Separation)
 
 
 
