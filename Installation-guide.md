@@ -2,5 +2,5 @@ The first step to install MoMA is to download and install Fiji from http://fiji.
 After doing so, run Fiji and click its _Help > Update..._ menu entry.
 
 In the upcoming ImageJ updater dialog, click on the _Manage Update Sites_ button:
-[[https://github.com/fjug/MoMA/wiki/images/updatesites1.png]]
-![MoMA logo](https://github.com/fjug/MoMA/wiki/images/MoMA_logo.png)
+![](https://github.com/fjug/MoMA/wiki/images/updatesites1.png)
+
