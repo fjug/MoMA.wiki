@@ -26,7 +26,7 @@ MoMA will then open and allow you to work with the data set:
 ![](https://github.com/fjug/MoMA/wiki/images/moma_main_gui.png)
 
 Details on the main user interface can be found here:
-* [MoMA#the-moma-user-interface](Post-processing)
+* [MoMA: The-moma-user-interface](MoMA#the-moma-user-interface)
 
 Use the _Export data_ button to finally save your analysis results. A dialog will show up, where you can select what to export.
 
