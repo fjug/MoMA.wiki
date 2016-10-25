@@ -29,7 +29,7 @@ Main user interface elements are:
    * The _Detailed Data View_ allows a closer look at the image intensities along the wiggly green line shown in the image of time point _t_. It also shows which segment hypotheses exist for this time point.
 
 ### Leveraged Editing
-Once the tracking is performed (_Optimize_ buttons has been clicked), MoMA will show segmented cells within the image viewers (see sample image above). Cell assignments between time points are shown in blue. Cell divisions are shown in orange, cell exits in red.
+Once the tracking is performed (_Optimize_ button has been clicked), MoMA will show segmented cells within the image viewers (see sample image above). Cell assignments between time points are shown in blue. Cell divisions are shown in orange, cell exits in red.
 Use the time slider to verify if the automatically determined solution is correct.
 
 In case you find a tracking error, you can interact with the show tracking solution in the following ways:
