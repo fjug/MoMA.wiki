@@ -7,7 +7,7 @@ The first step is to download and install Fiji from http://fiji.sc/Downloads.
 Afterwards, run Fiji and click its _Help > Update..._ menu entry.
 
 In the upcoming _ImageJ updater_ dialog, click on the _Manage Update Sites_ button:
-![](https://github.com/fjug/MoMA/wiki/images/updatesites1.png =300x)
+<img src="https://github.com/fjug/MoMA/wiki/images/updatesites1.png" width="300">
 
 Another dialog called "Manage update sites" will open. Click the _Add update site_ button and enter "MoMA" in the name column on the left and "http://sites.imagej.net/MoMA/" in the ULR column on the right. Click the _Close_ button afterwards:
 ![](https://github.com/fjug/MoMA/wiki/images/updatesites2.png)
