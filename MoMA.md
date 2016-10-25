@@ -1,17 +1,19 @@
 This page explains the user interface of MoMA. If you want to learn how to install MoMA, you are referred to the **[Installation guide](Installation guide)**. If you want to learn how MoMAs input data needs to be organised, and how MoMA can be run, you are referred to our **[Quick user guide](Quick user guide)**.
 
 ## The MoMA user interface
-
+After MoMA launched, you will see MoMAs main window: 
 ![MoMA main window](images/MoMA_gui.png)
 
-After MoMA launches, you will see a similar window as the one depicted above. Main user interface elements are:
+Main user interface elements are:
  * Three image viewers that (initially) show three consecutive time points.
  * A time slider which can be used to navigate through the time series. (_Hint:_ press `t` to focus on the slider, then use the cursor keys to navigate back and forth in time!)
- * A double slider (green) to select an optimization range. This feature comes handy if a very long time series has been loaded. In short: when the button `Optimize` is clicked, only the time points chosen by this slider will be tracked (find some additional details below in subsection 'leveraged editing').
- * Button `Optimize` starts the segmentation and tracking pipeline. Results will automatically be visualized.
- * Button `Restart` resets MoMA's tracking.
- * The export buttons do the expected and will ask additional questions...
- * At the very top, there are two additional tabs: the 'Cell Counting' tab gives an overview of how many cells and cell divisions have been detected throughout the dataset, and the 'Detailed Data View' allows you to have a closer look at the image intensities along the wiggly green line at time point t. It also shows which segment hypotheses exist for this time point (rectangles that stack at the top of the plot).
+ * A range slider (green) to select an optimization range. This feature becomes handy if a very long time series has been loaded. When the _Optimize_ button is clicked, only the time points chosen by this slider will be tracked (find some additional details below in subsection 'leveraged editing').
+ * The _Optimize_ button starts the segmentation and tracking pipeline. Results will automatically be visualized.
+ * The _Restart_ button resets MoMA's tracking.
+ * The _Export HTML_ and _Export Data_ buttons allow to save analysis results.
+ * At the very top, there are two additional tabs.
+   * The _Cell Counting_ tab gives an overview on how many cells and cell divisions have been detected throughout the dataset.
+   * The _Detailed Data View_ allows a closer look at the image intensities along the wiggly green line shown in the image of time point _t_. It also shows which segment hypotheses exist for this time point.
 
 ### Leveraged Editing
 Once the tracking is performed (button `Optimize` has been pushed), MoMA will show segmented cells within the image viewers (see sample image above), and all cell assignments between time points (mappings are shown in blue, divisions in orange, cell exits in red).
