@@ -16,15 +16,14 @@ Main user interface elements are:
    * The _Detailed Data View_ allows a closer look at the image intensities along the wiggly green line shown in the image of time point _t_. It also shows which segment hypotheses exist for this time point.
 
 ### Leveraged Editing
-Once the tracking is performed (button `Optimize` has been pushed), MoMA will show segmented cells within the image viewers (see sample image above), and all cell assignments between time points (mappings are shown in blue, divisions in orange, cell exits in red).
-Use the time slider to verify if the automatically found solution is correct.
+Once the tracking is performed (_Optimize_ buttons has been clicked), MoMA will show segmented cells within the image viewers (see sample image above). Cell assignments between time points are shown in blue. Cell divisions are shown in orange, cell exits in red.
+Use the time slider to verify if the automatically determined solution is correct.
 
-In case you find a tracking error, you can conveniently interact with the found tracking (leveraged editing) in the following ways:
- * Hovering over any of the image viewers highlights possible cell segments. Clicking on one of those forces the tracking to include the selected segment. (Shift+click forces any segment below the mouse cursor to be excluded from the found tracking solution.)
- * Similarly one can interact with assignments. The assignment views can switch from `OPT` (showing the found optimal tracking solution), to be showing a large set of alternative mappings, divisions, and exit assignments. These assignments can be filtered for better visibility and then, as explained before for segments, be forced or excluded by a simple mouse click.
- * The text field labeled with 'I see `?` cells!' can be used to enforce tracking solutions that contain precisely _k_ cells at the time point currently shown in the image viewer labeled `t`.
- * If you want to exclude that model resolves during leveraged editing change certain time points or any assignment between to consecutive time point, the check boxes to the right of the label `Correct are:` can be used. Select the columns that should become immutable and click on the button labeled `set`. The button `reset` would remove this immutability constraint for selected columns.
- * Last but not least, the button `<-all` would set ALL time points [0,t] to become immutable. Additionally, in case the 'opt. range'-slider is selecting a subset of the loaded data, the selected optimization range will jump ahead such that the beginning of the new optimization range aligns with the current time (of the time slider).
+In case you find a tracking error, you can interact with the show tracking solution in the following ways:
+ * Hovering over any of the image viewers highlights possible cell segments. Clicking on one of those forces the tracking to include the selected segment. Use SHIFT+click to exclude a segment from the tracking solution.
+ * Similarly, one can interact with assignments. The assignment views can switch from `OPT` (showing the found optimal tracking solution), to be showing a large set of alternative mappings, divisions, and exit assignments. These assignments can be filtered for better visibility and then, as explained above for segments, be forced or excluded by a simple mouse click.
+ * The text field labeled with 'I see `?` cells!' can be used to enforce tracking solutions that contain precisely _k_ cells at the time point _t_.
+ * After you manually corrected a time point, you may want to protect it from being changed again by the optimiser. Therefore, just activate the the _Correct are_ checkbox below the time point. Analogously, you can protect assignments between time points. After activating such checkboxes, click the _set_ button to save the protection. The _<-all_ button allows protecting all time points [0,t] from modification. 
 
 ## Keyboard Shortcuts
 
