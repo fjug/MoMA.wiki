@@ -19,10 +19,11 @@ After restarting Fiji, a menu entry _Plugins > MoMA_ should appear. If not, plea
 
 Follow the instructions in our [Quick user guide](Quick user guide) to learn how MoMA can be used.
 
-# Downloading command line tools for MoMA
+# Installation of command line tools for MoMA
 To run MoMAs command line tools, you need either Java 8 Development Kit or Runtime Environment installed on your computer. Download and install it from here:
- * [Download Java 8 for Mac](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) (Development Kit)
- * [Download Java 8 for Mac](http://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html) (Runtime Environment)
+* [Download Java 8 for Mac](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) (Development Kit)
+* [Download Java 8 for Mac](http://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html) (Runtime Environment)
+
 * Download the most recent version of MotherMachine_.jar and MMPreprocess_.jar from here:
 http://sites.imagej.net/MoMA/plugins/
 
