@@ -3,6 +3,6 @@ In order to run MoMA from the command line, you need to follow the installation 
 
 Afterwards, you can execute MoMA
 
-'''
+```
 test
-'''
+```
