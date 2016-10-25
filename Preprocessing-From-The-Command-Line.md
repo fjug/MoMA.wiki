@@ -38,8 +38,8 @@ Data are imported in Fiji using the BioFormats library which supports over 140 f
 
 The ImageJ-macro `moma_pre_cli.ijm` takes arguments with the syntax `Arg_flag1__value1__ArgSep__Arg_flag2__value2__ArgSep__…`; this somewhat unsual syntax circumvents the fact that ImageJ accepts only one argument when called from the command line with a macro. It recognizes the following flags:
 
-- **i**: path of raw image to analyze
-- **o**: path of folder to use for output
+- **i**: path of raw image folder to process
+- **o**: path of folder where the splitted growth channels should be saved
 - **p**: name of the position to be loaded
 - **x**: path of cropping ROI for this position (optional but recommended)
 - **r**: rotation angle (in [180, 90, -90, 270]; optional)
