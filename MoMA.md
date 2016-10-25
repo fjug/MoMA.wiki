@@ -1,10 +1,5 @@
 This page explains the user interface of MoMA. If you want to learn how to install MoMA, you are referred to the [Installation guide](Installation guide). If you want to learn how MoMAs input data needs to be organised, and how MoMA can be run, you are referred to our [Quick user guide](Quick user guide).
 
-## Prerequisite
-Actually, MoMA process is powered by [Gurobi Solver engine](http://www.gurobi.com/). Users need a proper license file installed in order to run MoMA process. When you have the valid license from Gurobi web site, run _Plugins > MoMA > SingleSteps > MoMA_. Simply copy and paste ```grbgetkey xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx``` in the **Getting Gurobi License File** dialog.
-
-![Getting Gurobi License File Window](images/Getting_Gurobi_License_File_and_Desktop.png)
-
 ## Starting MoMA
 If you run MoMA using the procedure introduced in the [Quick user guide](Quick user guide), you select a data set to analyse from a dialog.
 
