@@ -1,7 +1,7 @@
 This quick user guide gives short instructions on how to run the MoMA Fiji plugins in order to process your data.
 
 # Input data organisation
-Assuming your Microscope acquired a series of images showing the mother machine as a time series. Every image should only contain a single 2D image. Thus, if you acquired two colour channels, there should be two image files per time frame. The files should all be located in one folder. Filenames should contain the sequence _tx_cy.tif, where x corresponds to the time frame number and y corresponds to the channel number. Both x and y must include leading zeros so that the numbers always have 4 digits. An example folder may look like this:
+Assuming your microscope acquired a series of images showing the mother machine as a time series. Every image should only contain a single 2D image. Thus, if you acquired two colour channels, there should be two image files per time frame. The files should all be located in one folder. Filenames should contain the sequence _tx_cy.tif, where x corresponds to the time frame number and y corresponds to the channel number. Both x and y must include leading zeros so that the numbers always have 4 digits. An example folder may look like this:
 <div align="center"><img src="https://github.com/fjug/MoMA/wiki/images/moma_data_preparation.png" width="500"></div>
 
 The images should furthermore look like this:
