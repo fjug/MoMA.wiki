@@ -10,7 +10,7 @@ The images should furthermore look like this:
 # Mother Machine Analysis
 Run Fiji and run MoMA from the Fiji menu entry _Plugins > MoMA > MoMA pipeline_. A dialog will open asking you to enter the folder location where the images are saved and furthermore the number of acquired color channels:
 
-<div align="center"><img src="https://github.com/fjug/MoMA/wiki/images/moma_pipeline_config.png" width="500"></div>
+<div align="center"><img src="https://github.com/fjug/MoMA/wiki/images/moma_pipeline_config.png" width="400"></div>
 
 MoMA will now preprocess the images. The first step is image registration between time frames. The second step is extracting growth channels which will be listed and further processed afterwards. Both processes are fully automatic. If there are any issues with these steps, look here for detailed information:
 * [Image Registration](Image Registration) and 
