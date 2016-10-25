@@ -1,6 +1,6 @@
 The following instructions describe how to automate the preprocessing of raw microscopy data for MoMA from the command line. Because it uses the tools introduced in the previous sections ([Image Registration](Image Registration) and [Growth Channel Separation](Growth Channel Separation)) and produces the same output as manual preprocessing, it is probably easier to start by analysing [a few simple datasets](MoMA Datasets) by hand.
 
-For a given experiment, each position is analysed independently. At first, an ImageJ-macro is used to import the raw data, register all frames with HyperStackReg. In a second step, MMPreprocess is called to produce the files usable in MoMA.
+For a given experiment, each position is analysed independently. At first, an ImageJ-macro is used to import the raw data, register all frames with HyperStackReg. In a second step, MMPreprocess is called to produce the splitted files which can be analysed using MoMA.
 For standardisation issues, it is recommended to create three subfolders inside the raw image data directory:
 * "1_registered": to store the result of the image registration step,
 * "2_splitted": with subfolders containing the individual growth channel image sequences
@@ -9,10 +9,10 @@ For standardisation issues, it is recommended to create three subfolders inside 
 A bash script is executed with the relevant arguments to run all preprocessing steps.
 
 # Installation
-* Follow the instructions here: [Installation guide](Installation guide), also follow the instructions on that side for installation of the command line tools
+* Follow the instructions here: [Installation guide](Installation guide), also follow the instructions on that page for installation of the command line tools
 * Download the ImageJ macro [`moma_pre_cli.ijm`](macros/moma_pre_cli.ijm).  
 * Download the bash script for automated preprocessing [`moma_pre_cli`](scripts/moma_pre_cli).
-* We recommend to put jar files, ImageJ macros and bash scripts in the same folder and make this folder part of the systems PATH variable. Furthermore, the bash script need to be executable. Use `chmod u+x moma_pre_cli` to make the script executable.
+* We recommend to put all jar files, ImageJ macros and bash scripts in the same folder and make this folder part of the systems PATH variable. Furthermore, the bash script need to be executable. Use `chmod u+x moma_pre_cli` to make the script executable.
 
 ## Further prerequisites
 - A link named `fiji`, pointing to the ImageJ executable (e.g. `ImageJ-macosx`), must be found in your PATH.  You can create it using `ln -s ...` and need to ensure that the link file can be executed (`chmod +x ...`).
