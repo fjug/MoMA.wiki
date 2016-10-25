@@ -8,7 +8,7 @@ If you acquired two colour channels, there should be two image files per time fr
 <div align="center"><img src="https://github.com/fjug/MoMA/wiki/images/moma_data_preparation.png" width="500"></div>
 
 # Mother Machine Analysis
-After starting Fiji, run MoMA from the Fiji menu entry _Plugins > MoMA > MoMA pipeline_. A dialog will open asking you to enter the folder location where the images are saved and furthermore the number of acquired color channels:
+After starting Fiji, run MoMA from the Fiji menu entry _Plugins > MoMA > MoMA pipeline_. A dialog will open asking for the folder location where the raw image sequences are saved and the number of acquired color channels:
 
 <div align="center"><img src="https://github.com/fjug/MoMA/wiki/images/moma_pipeline_config.png" width="400"></div>
 
@@ -19,16 +19,16 @@ After clicking _Ok_, MoMA will preprocess the images. The first step is image re
 After the growth channels were separated, MoMA will open a dialog where you can select the growth channel dataset to analyse:
 <div align="center"><img src="https://github.com/fjug/MoMA/wiki/images/moma_dataset_selection.png" width="300"></div>
 
-MoMA will then open and allow you to work with the data set:
+MoMA will then open the main user interface allowing curation of an automatically determined tracking solution:
 <div align="center"><img src="https://github.com/fjug/MoMA/wiki/images/moma_main_gui.png" width="500"></div>
 
 Details on the main user interface can be found here:
-* [MoMA: The-moma-user-interface](MoMA#the-moma-user-interface)
+* [MoMA: The moma user interface](MoMA#the-moma-user-interface)
 
 Use the _Export data_ button to finally save your analysis results. A dialog will show up, where you can select what to export:
 <div align="center"><img src="https://github.com/fjug/MoMA/wiki/images/moma_export_data.png" width="300"></div>
 
-When saving, you can change the output folder manually. It is recommmend to keep the suggested output folder, because MoMA can differentiate between growth channels which were processed already and which not. Thus, when you run the _MoMA pipeline_ plugin again, you will see a * marker behind all data sets which were analysed already.
+When exporting HTML or data, you can change the output folder manually. It is recommmend to keep the suggested output folder, because then MoMA can differentiate between growth channels which were processed already and which not. Thus, when you run the _MoMA pipeline_ plugin again, you will see a * marker behind all data sets which were analysed already.
 
 # Output data organisation
 MoMA generates new subfolders inside the input folder representing the individual processing steps. The analysis result data is stored in the folder _3 analysed_ : 
