@@ -8,4 +8,4 @@ To get started, read our
 * **[Quick user guide](Quick user guide)**
 
 and download
-* **[MoMA Datasets](Example data)**
+* **[Example Datasets](MoMA Datasets)**
