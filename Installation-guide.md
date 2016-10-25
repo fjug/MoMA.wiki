@@ -10,7 +10,7 @@ In the upcoming _ImageJ updater_ dialog, click on the _Manage Update Sites_ butt
 
 <div align="center"><img src="https://github.com/fjug/MoMA/wiki/images/updatesites1.png" width="500"></div>
 
-Another dialog called "Manage update sites" will open. Click the _Add update site_ button and enter "MoMA" in the _name_ column on the left and "http://sites.imagej.net/MoMA/" in the _URL_ column on the right. Click the _Close_ button afterwards.
+The _Manage update sites_ dialog will open. Click the _Add update site_ button and enter "MoMA" in the _name_ column on the left and "http://sites.imagej.net/MoMA/" in the _URL_ column on the right. Click the _Close_ button afterwards.
 
 <div align="center"><img src="https://github.com/fjug/MoMA/wiki/images/updatesites2.png" width="500"></div>
 
