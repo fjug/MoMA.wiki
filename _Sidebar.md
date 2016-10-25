@@ -1,6 +1,7 @@
 [Home](Home)
 
-**User Manual**
+**[Installation guide](Installation guide)**
+**[Quick user guide](Quick user guide)**
 
 1. [Pre-processing](Pre-processing)
   1. [Image Registration](Image Registration)
