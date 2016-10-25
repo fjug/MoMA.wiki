@@ -1,4 +1,4 @@
-To help users test that MoMA and its preprocesing tools are installed correctly, we provide sample datasets.
+The following example data sets are available for download to show for which kind of image data MoMA was made. If your image data appears different and you would like to know how to utilize MoMA for its analysis, just [contact us](mailto:jug@mpi-cbg.de)!
 
 # MoMA single growth channel image data
  * [MoMA example dataset](datasets/MoMA_example.tar.gz) (200 time points, 2 channels, single growth channel, 59MB) 
