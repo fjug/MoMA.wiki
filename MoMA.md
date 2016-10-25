@@ -5,7 +5,7 @@ After MoMA launched, you will see MoMAs main window:
 ![MoMA main window](images/MoMA_gui.png)
 
 Main user interface elements are:
- * Three image viewers that (initially) show three consecutive time points.
+ * Three image viewers that show three consecutive time points.
  * A time slider which can be used to navigate through the time series. (_Hint:_ press `t` to focus on the slider, then use the cursor keys to navigate back and forth in time!)
  * A range slider (green) to select an optimization range. This feature becomes handy if a very long time series has been loaded. When the _Optimize_ button is clicked, only the time points chosen by this slider will be tracked (find some additional details below in subsection 'leveraged editing').
  * The _Optimize_ button starts the segmentation and tracking pipeline. Results will automatically be visualized.
