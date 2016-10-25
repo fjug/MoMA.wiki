@@ -3,11 +3,11 @@ MoMA is available for download in two different ways:
 * Advanced users may want to try the command line tools to facilitate automated analysis of many data sets, e.g. by exploiting high performance computing capabilities. Advanced users may also profit from direct access to MoMAs open source code.
 
 # Installation of Fiji and MoMAs Fiji plugin
-The first step to install MoMA is to download and install Fiji from http://fiji.sc/Downloads.
-After doing so, run Fiji and click its _Help > Update..._ menu entry.
+The first step is to download and install Fiji from http://fiji.sc/Downloads.
+Afterwards, run Fiji and click its _Help > Update..._ menu entry.
 
-In the upcoming ImageJ updater dialog, click on the _Manage Update Sites_ button:
-![](https://github.com/fjug/MoMA/wiki/images/updatesites1.png)
+In the upcoming _ImageJ updater_ dialog, click on the _Manage Update Sites_ button:
+![](https://github.com/fjug/MoMA/wiki/images/updatesites1.png =300x)
 
 Another dialog called "Manage update sites" will open. Click the _Add update site_ button and enter "MoMA" in the name column on the left and "http://sites.imagej.net/MoMA/" in the ULR column on the right. Click the _Close_ button afterwards:
 ![](https://github.com/fjug/MoMA/wiki/images/updatesites2.png)
