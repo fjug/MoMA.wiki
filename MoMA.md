@@ -32,15 +32,15 @@ In case you find a tracking error, you can interact with the show tracking solut
 | t	   | Focus on time slider            | a                 | Show Cell Counting Panel        |
 | r        | Reset optimization (tracking)   | s                 | Show Segm. & Assignment Panel   |
 | o        | (continue to) Optimize          | d                 | Show Detailed Data Panel        |
-| v        | Switch channel to show at 't'   | b                 | Toggle show segment annotations |
+| v        | Switch channel to show at _t_   | b                 | Toggle show segment annotations |
 | ?,[0-9]  | I see ... cells!                | e                 | Export data...                  |
 
 ## Keyboard + Mouse
 
 | Shortcut | Function                        | Shortcut          | Function                        |
 |----------|---------------------------------|-------------------|---------------------------------|
-| *click*  | Force segment / assignment.     | shift+*click*     | Hide all assignments below mouse. (Available in AssignmentView.) |
-| ctrl+*click* | Avoid segment / assignment. | *right-click*     | Show all hidden assignments. (Available in AssignmentView.) |
-| *click*+drag | Filter by min/max cost. (Available in AssignmentView.) | *double-click* | Enter min/max cost via textboxes. (Available in AssignmentView.) |
-| shift+ctrl+*click* | Prune tracking starting at segment. |     |                                 |
+| *click*  | Force segment / assignment      | SHIFT+*click*     | Hide all assignments below mouse (Available in AssignmentView) |
+| CTRL+*click* | Avoid segment / assignment  | *right-click*     | Show all hidden assignments  (Available in AssignmentView) |
+| *click*+drag | Filter by min/max cost (Available in AssignmentView) | *double-click* | Enter min/max cost via textboxes (Available in AssignmentView) |
+| SHIFT+CTRL+*click* | Prune tracking starting at segment |     |                                 |
 
