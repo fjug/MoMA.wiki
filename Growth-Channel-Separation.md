@@ -11,8 +11,6 @@ For that matter we need to align the growth channels vertically, determine their
  * Follow the instructions here:
 [Installation guide](Installation guide#installation-of-command-line-tools-for-moma)
  * Download [utility bash script](scripts/moma_preprocess) `moma_preprocess`.  
-*Note:* `moma_preprocess` requires version 1.7 or higher of the Java Runtime Environment.
-
 
 # Prerequisites
 - `moma_preprocess` downloaded and executable on your computer (PATH variable extended so you can run it from everywhere; environment variable MMPRE_HOME needs to point to the location you've downloaded the jar file to.)
@@ -25,8 +23,6 @@ For that matter we need to align the growth channels vertically, determine their
 
 Example launch line (using the utility bash script): \
 `moma_preprocess -i /absolute/path/to/raw/data/directory/ -c 2`
-
-By default, `moma_preprocess` produces a folder named `output` inside the input folder.
 
 The following arguments can be used:
 
