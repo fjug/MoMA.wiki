@@ -6,10 +6,6 @@ We recommend you to install either the Java 8 Runtime Environment OR Java 8 Deve
  * [Download Java 8 for Mac](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) (Development Kit)
  * [Download Java 8 for Mac](http://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html) (Runtime Environment)
 
-## [**Download MoMA**](jars/MoMA_0.9.6.jar)
-
-Version history... 
-
 To simplify starting MoMA we offer you a small [utility bash script](scripts/moma) which runs from within any terminal window (on Mac and LINUX).
 The given example script expects you to set a environment variable `MM_HOME` that needs to point to the folder your downloaded MoMA to. This folder is then used by MoMA to store settings or dump error logs.
 
