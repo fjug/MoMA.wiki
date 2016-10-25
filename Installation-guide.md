@@ -11,10 +11,12 @@ In the upcoming _ImageJ updater_ dialog, click on the _Manage Update Sites_ butt
 <div align="center"><img src="https://github.com/fjug/MoMA/wiki/images/updatesites1.png" width="500"></div>
 
 Another dialog called "Manage update sites" will open. Click the _Add update site_ button and enter "MoMA" in the name column on the left and "http://sites.imagej.net/MoMA/" in the ULR column on the right. Click the _Close_ button afterwards:
-![](https://github.com/fjug/MoMA/wiki/images/updatesites2.png)
+
+<div align="center"><img src="https://github.com/fjug/MoMA/wiki/images/updatesites2.png" width="500"></div>
 
 Close the _ImageJ Updater_ window by clicking the _Apply changes_ button:
-![](https://github.com/fjug/MoMA/wiki/images/updatesites3.png)
+
+<div align="center"><img src="https://github.com/fjug/MoMA/wiki/images/updatesites3.png" width="500"></div>
 
 After restarting Fiji, a menu entry _Plugins > MoMA_ should appear. If not, please [contact us](mailto:jug@mpi-cbg.de)!
 
