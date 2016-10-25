@@ -30,6 +30,8 @@ To run MoMAs command line tools, you need either Java 8 Development Kit or Runti
 * Download the most recent version of MotherMachine_.jar and MMPreprocess_.jar from here:
 http://sites.imagej.net/MoMA/plugins/
 
+Detailed information on how to apply the preprocessing steps from the command line can be found here:
+* (Preprocessing From The Command Line)[Preprocessing From The Command Line]
 
 
 
