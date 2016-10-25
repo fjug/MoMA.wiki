@@ -23,9 +23,7 @@ After restarting Fiji, a menu entry _Plugins > MoMA_ should appear. If not, plea
 Check the installation by clicking the menu _Plugins > MoMA > SingleSteps > MoMA_;
 
 When you run MoMA for the first time, it will ask you to get a license for the [Gurobi Solver engine](http://www.gurobi.com/) it utilises for optimisation. Visit http://www.gurobi.com/downloads/licenses/license-center to acquire this license. Afterwards, copy and paste ```grbgetkey xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx``` in the **Getting Gurobi License File** dialog.
-
-![Getting Gurobi License File Window](images/Getting_Gurobi_License_File_and_Desktop.png)
-
+<div align="center"><img src="https://github.com/fjug/MoMA/wiki/images/Getting_Gurobi_License_File_and_Desktop.png" width="400"></div>
 
 Follow the instructions in our [Quick user guide](Quick user guide) to learn how MoMA can be used.
 
