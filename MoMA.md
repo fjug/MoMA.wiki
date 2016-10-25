@@ -5,6 +5,9 @@ If you run MoMA using the procedure introduced in the **[Quick user guide](Quick
 
 Alternatively, you can open an image sequence in Fiji showing a single growth channel using the "File > Import > Image Sequence" menu in Fiji. Afterwards, just run MoMA using the _Plugins > MoMA > SingleSteps > Apply MoMA to current image_ menu entry.
 
+Furthermore, you can run MoMA from the command line as explained here:
+**[Running MoMA from the command line](Running MoMA from the command line)**
+
 ## The MoMA user interface
 After MoMA launched, you will see MoMAs main window: 
 ![MoMA main window](images/MoMA_gui.png)
