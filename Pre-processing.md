@@ -9,4 +9,4 @@ For a given image sequence of this kind, each growth channel is analyzed indepen
 
 The output of the pre-processing will be a sequence of image stacks, each containing all available time points and color channels for one of the growth channels.
 
-Once you have installed the tools above and if you wish to analyse several datasets and/or large ones, you can automate the preprocessing [from the command line](Preprocessing From The Command Line).
+If needed, the preprocessing steps may be run [from the command line](Preprocessing From The Command Line).
