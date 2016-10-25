@@ -1,5 +1,5 @@
 MoMA is available for download in two different ways:
-* For new users it is recommend to try out the Fiji plugins which guide him or her through the analysis process.
+* For **new users** it is **recommended** to try out the **Fiji plugins** which guide him or her through the analysis process.
 * Advanced users may want to try the command line tools to facilitate automated analysis of many data sets, e.g. by exploiting high performance computing capabilities. Advanced users may also profit from direct access to MoMAs open source code.
 
 # Installation of Fiji and MoMAs Fiji plugin
