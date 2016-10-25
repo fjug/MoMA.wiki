@@ -1,3 +1,8 @@
+MoMA is available for download in two different ways:
+* For new users it is recommend to try out the Fiji plugins which guide him or her through the analysis process.
+* Advanced users may want to try the command line tools to facilitate automated analysis of many data sets, e.g. by exploiting high performance computing capabilities. Advanced users may also profit from direct access to MoMAs open source code.
+
+# Installation of Fiji and MoMAs Fiji plugin
 The first step to install MoMA is to download and install Fiji from http://fiji.sc/Downloads.
 After doing so, run Fiji and click its _Help > Update..._ menu entry.
 
@@ -11,3 +16,16 @@ Close the _ImageJ Updater_ window by clicking the _Apply changes_ button:
 ![](https://github.com/fjug/MoMA/wiki/images/updatesites3.png)
 
 After restarting Fiji, a menu entry _Plugins > MoMA_ should appear. If not, please [contact us](mailto:jug@mpi-cbg.de)!
+
+Follow the instructions in our [Quick user guide](Quick user guide) to learn how MoMA can be used.
+
+# Downloading command line tools for MoMA
+To run MoMAs command line tools, you need either Java 8 Development Kit or Runtime Environment installed on your computer. Download and install it from here:
+ * [Download Java 8 for Mac](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) (Development Kit)
+ * [Download Java 8 for Mac](http://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html) (Runtime Environment)
+* Download the most recent version of MotherMachine_.jar and MMPreprocess_.jar from here:
+http://sites.imagej.net/MoMA/plugins/
+
+
+
+
