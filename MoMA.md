@@ -1,4 +1,4 @@
-This page explains the user interface of MoMA. If you want to learn how to install MoMA, you are referred to the **[Installation guide](Installation guide)**. If you want to learn how MoMA data needs to be organised, and how MoMA can be run, you are referred to our **[Quick user guide](Quick user guide)**.
+This page explains the user interface of MoMA. If you want to learn how to install MoMA, you are referred to the **[Installation guide](Installation guide)**. If you want to learn how MoMAs input data needs to be organised, and how MoMA can be run, you are referred to our **[Quick user guide](Quick user guide)**.
 
 ## The MoMA user interface
 
