@@ -1,7 +1,7 @@
 The following example data sets are available for download to show for which kind of image data MoMA was made. If your image data appears different and you would like to know how to utilize MoMA for its analysis, just [contact us](mailto:jug@mpi-cbg.de)!
 
 # MoMA single growth channel image data
- * [MoMA example dataset](datasets/MoMA_example.tar.gz) (200 time points, 2 channels, single growth channel, 59MB) 
+ * [MoMA example dataset](datasets/MoMA_example.tar.gz) (40 time points, 2 channels, single growth channel, 59MB) 
  run MoMA as explained here: [Running MoMA from the command line](Running MoMA from the command line)
 ```
 java -jar MotherMachine_0.10.0.jar -c 2 -i /full/path/to/MoMA_example.tar.gz
