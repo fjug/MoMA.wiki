@@ -9,4 +9,4 @@ To get started, read our
 
 and download
 * **[Example Datasets](MoMA Datasets)**
-* **[Tutorial Movies](Tutorial Movies)**
+* **[Tutorial Movies](MoMA Movies)**
