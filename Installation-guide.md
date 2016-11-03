@@ -28,7 +28,7 @@ When you run MoMA for the first time, it will ask you to get a license for the [
 Follow the instructions in our [Quick user guide](Quick user guide) to learn how MoMA can be used.
 
 # Installation of command line tools for MoMA
-The following procedures are not neccessary for running MoMA inside Fiji and are only recommended to be performed by advanced users requireing command line experience.
+The following procedures are not neccessary for running MoMA inside Fiji. These steps are only recommended to be performed by advanced users requiring command line functionality.
 
 To run MoMAs command line tools, you need either Java 8 Development Kit or Runtime Environment installed on your computer. Download and install it from here:
 * [Download Java 8 JDK](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) (Development Kit)
