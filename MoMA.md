@@ -27,7 +27,7 @@ Main user interface elements are:
 Once the tracking is performed (_Optimize_ button has been clicked), MoMA will show segmented cells within the image viewers (see sample image above). Cell assignments between time points are shown in blue. Cell divisions are shown in orange, cell exits in red.
 Use the time slider to verify if the automatically determined solution is correct.
 
-In case you find a tracking error, you can interact with the show tracking solution in the following ways:
+In case you find a tracking error, you can interact with the visualised tracking solution in the following ways:
  * Hovering over any of the image viewers highlights possible cell segments. Clicking on one of those forces the tracking to include the selected segment. Use SHIFT+click to exclude a segment from the tracking solution.
  * Similarly, one can interact with assignments. The assignment views can switch from `OPT` (showing the found optimal tracking solution), to be showing a large set of alternative mappings, divisions, and exit assignments. These assignments can be filtered for better visibility and then, as explained above for segments, be forced or excluded by a simple mouse click.
  * The text field labeled with 'I see `?` cells!' can be used to enforce tracking solutions that contain precisely _k_ cells at the time point _t_.
