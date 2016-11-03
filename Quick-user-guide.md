@@ -32,7 +32,7 @@ When exporting data, you can change the output folder manually. It is recommmend
 
 # Output data organisation
 MoMA generates new subfolders inside the input folder representing the individual processing steps. The analysis result data is stored in the folder _3 analysed_ : 
-<div align="center"><img src="https://github.com/fjug/MoMA/wiki/images/moma_data_postprocessing.png" width="500"></div>
+<div align="center"><img src="https://github.com/fjug/MoMA/wiki/images/moma_data_postprocessing2.png" width="500"></div>
 
 Further information on the structure of the analysis result files can be found here:
 * [Post-processing](Post-processing)
