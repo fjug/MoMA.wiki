@@ -8,7 +8,7 @@ If you acquired two colour channels, there should be two image files per time po
 <div align="center"><img src="https://github.com/fjug/MoMA/wiki/images/moma_data_preparation.png" width="500"></div>
 
 # Mother Machine Analysis
-After starting Fiji, run MoMA from the Fiji menu entry _Plugins > MoMA > MoMA pipeline_. A dialog will open asking for the folder location where the raw image sequences are saved and the number of acquired color channels:
+After starting Fiji, run MoMA from the Fiji menu entry _Plugins > MoMA > MoMA Application_. A dialog will open asking for the folder location where the raw image sequences are saved and the number of acquired color channels:
 
 <div align="center"><img src="https://github.com/fjug/MoMA/wiki/images/moma_pipeline_config.png" width="400"></div>
 
