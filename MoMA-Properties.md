@@ -1,8 +1,8 @@
-MoMA exposes some parameters to the user in two properties files. One is containing default parameters for all available parameters and will be loaded every time MoMA is started, the other can optionally be used via a command line parameter and only needs to contain those properties that should diverge from the values set in the global properties file.
+MoMA exposes some parameters to the user in two properties files. One contains default parameters for all available parameters and will be loaded every time MoMA is started, the other can optionally be used via a command line parameter and only needs to contain those properties that should diverge from the values set in the global properties file.
 
 **The global properties file**
 
-When MoMA is starting it will look for a file called 'mm.properties' i) in the current folder, and ii) anywhere in the Java Classpath. In case such a file is not found, MoMA will use default values for all parameters (see below) and create such a file at termination time. The following message printed on the console will indicate this:
+When MoMA starts it will look for a file called 'mm.properties' i) in the current folder, and ii) anywhere in the Java Classpath. In case such a file is not found, MoMA will use default values for all parameters (see below) and create such a file at termination time. The following message printed on the console will indicate this:
 
 ```
 No default properties file 'mm.properties' found in current path or classpath... I will create one at termination time!
