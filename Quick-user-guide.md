@@ -4,7 +4,7 @@ This quick user guide gives short instructions on how to run the MoMA Fiji plugi
 Assuming your microscope acquired a series of images showing the mother machine as a time series. Every image file should only contain a single 2D image, e.g. looking like this:
 <div align="center"><img src="https://github.com/fjug/MoMA/wiki/images/example_raw_frame_SMALL.png" width="500"></div>
 
-If you acquired two colour channels, there should be two image files per time frame. The files should all be located in one folder. Filenames should contain the sequence _tx_cy.tif, where x corresponds to the time frame number and y corresponds to the channel number. Both, x and y must include leading zeros so that the numbers always have 4 digits. An example folder may look like this:
+If you acquired two colour channels, there should be two image files per time point. The files should all be located in one folder. Filenames should contain the sequence _tx_cy.tif, where x corresponds to the time frame number and y corresponds to the channel number. Both, x and y must include leading zeros so that the numbers always have 4 digits. An example folder would look like this:
 <div align="center"><img src="https://github.com/fjug/MoMA/wiki/images/moma_data_preparation.png" width="500"></div>
 
 # Mother Machine Analysis
@@ -16,7 +16,7 @@ After clicking _Ok_, MoMA will preprocess the images. The first step is image re
 * [Image Registration](Image Registration) and 
 * [Growth Channel Separation](Growth Channel Separation)
 
-After the growth channels were separated, MoMA will open a dialog where you can select the growth channel dataset to analyse:
+After the growth channels are separated, MoMA will open a dialog where you can select the growth channel dataset to analyse:
 <div align="center"><img src="https://github.com/fjug/MoMA/wiki/images/moma_dataset_selection.png" width="300"></div>
 
 MoMA will then open the main user interface allowing curation of an automatically determined tracking solution:
@@ -28,7 +28,7 @@ Details on the main user interface can be found here:
 Use the _Export data_ button to finally save your analysis results. A dialog will show up, where you can select what to export:
 <div align="center"><img src="https://github.com/fjug/MoMA/wiki/images/moma_export_data.png" width="300"></div>
 
-When exporting HTML or data, you can change the output folder manually. It is recommmend to keep the suggested output folder, because then MoMA can differentiate between growth channels which were processed already and which not. Thus, when you run the _MoMA pipeline_ plugin again, you will see a * marker behind all data sets which were analysed already.
+When exporting data, you can change the output folder manually. It is recommmend to keep the suggested output folder, because then MoMA can differentiate between growth channels which were processed already and which not. Thus, when you run the _MoMA pipeline_ plugin again, you will see a * marker behind all data sets which were analysed already.
 
 # Output data organisation
 MoMA generates new subfolders inside the input folder representing the individual processing steps. The analysis result data is stored in the folder _3 analysed_ : 
