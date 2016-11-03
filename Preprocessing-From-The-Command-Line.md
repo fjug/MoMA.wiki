@@ -1,9 +1,9 @@
-The following instructions describe how to automate the preprocessing of raw microscopy data for MoMA from the command line. Because it uses the tools introduced in the previous sections ([Image Registration](Image Registration) and [Growth Channel Separation](Growth Channel Separation)) and produces the same output as manual preprocessing, it is probably easier to start by analysing [a few simple datasets](MoMA Datasets) by hand.
+The following instructions describe how to automate the preprocessing of raw microscopy data for MoMA from the command line. As it uses the tools introduced in the previous sections ([Image Registration](Image Registration) and [Growth Channel Separation](Growth Channel Separation)) and produces the same output as manual preprocessing, it is probably easier to start by analysing [a few simple datasets](MoMA Datasets) by hand.
 
 For a given experiment, each position is analysed independently. At first, an ImageJ-macro is used to import the raw data, register all frames with HyperStackReg. In a second step, MMPreprocess is called to produce the splitted files which can be analysed using MoMA.
 For standardisation issues, it is recommended to create three subfolders inside the raw image data directory:
 * "1_registered": to store the result of the image registration step,
-* "2_splitted": with subfolders containing the individual growth channel image sequences
+* "2_split": with subfolders containing the individual growth channel image sequences
 * "3_analysed": with the same subfolders containing the analysis results files
 
 A bash script is executed with the relevant arguments to run all preprocessing steps.
