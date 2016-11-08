@@ -1,7 +1,7 @@
 The following example data set is available for download to show for which kind of image data MoMA was made. If your image data appears different and you would like to know how to utilize MoMA for its analysis, just [contact us](mailto:jug@mpi-cbg.de)!
 
 # Example data for running the MoMA application
-[moma example dataset](datasets/MoMA_preproc_example.tar.gz) (10 time points, 2 channels, raw data, 33MB) 
+Download [MoMA example dataset](datasets/MoMA_preproc_example.tar.gz) (10 time points, 2 channels, raw data, 33MB) 
 * Unpack this archive and enter the folder location in the dialog when running the MoMA application, as explained in the **[Quick user guide](Quick user guide)**
 
 NB: we intentionally provide a dataset which is tilted to illustrate how `moma_preprocess` straightens the growth channels orientation.
