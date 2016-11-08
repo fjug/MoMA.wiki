@@ -16,7 +16,7 @@ The _Manage update sites_ dialog will open. Click the _Add update site_ button a
 
 Close the _ImageJ Updater_ window by clicking the _Apply changes_ button:
 
-<div align="center"><img src="https://github.com/fjug/MoMA/wiki/images/updatesites3.png" width="500"></div>
+<div align="center"><img src="https://github.com/fjug/MoMA/wiki/images/updatesites4.png" width="500"></div>
 
 After restarting Fiji, a menu entry _Plugins > MoMA_ should appear. If not, please [contact us](mailto:jug@mpi-cbg.de)!
 
