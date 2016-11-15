@@ -22,7 +22,7 @@ After the growth channels are separated, MoMA will open a dialog where you can s
 MoMA will then open the main user interface allowing curation of an automatically determined tracking solution:
 <div align="center"><img src="https://github.com/fjug/MoMA/wiki/images/moma_main_gui.png" width="500"></div>
 
-Details on the main user interface can be found here:
+Click the "Optimise" button in order to display a first potential tracking solution. Details on the main user interface can be found here:
 * [MoMA: The moma user interface](MoMA#the-moma-user-interface)
 
 Use the _Export data_ button to finally save your analysis results. A dialog will show up, where you can select what to export:
