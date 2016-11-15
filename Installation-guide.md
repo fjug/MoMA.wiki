@@ -2,7 +2,7 @@ MoMA is available for download in two different ways:
 * For **new users** it is **recommended** to try out the **Fiji plugins** which will guide you through the analysis process.
 * Advanced users may want to try the command line tools to facilitate automated pre-processing of many data sets, e.g. by exploiting high performance computing capabilities. Advanced users may also profit from direct access to MoMAs [open source code](Developing MoMA).
 
-# Installation of Fiji and MoMAs Fiji plugin
+# Installation of Fiji and the MoMA plugin
 The first step is to download and install Fiji from http://fiji.sc/Downloads.
 Afterwards, run Fiji and click its _Help > Update..._ menu entry.
 
@@ -20,9 +20,10 @@ Close the _ImageJ Updater_ window by clicking the _Apply changes_ button:
 
 After restarting Fiji, a menu entry _Plugins > MoMA_ should appear. If not, please [contact us](mailto:jug@mpi-cbg.de)!
 
+## Running MoMA for the first time
 Check the installation by clicking the menu _Plugins > MoMA > MoMA application_;
 
-When you run MoMA for the first time, it will ask you to get a license for the [Gurobi Solver engine](http://www.gurobi.com/) it utilises for optimisation. Visit http://www.gurobi.com/downloads/licenses/license-center to acquire this license. Afterwards, copy and paste ```grbgetkey xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx``` in the **Getting Gurobi License File** dialog.
+When you run MoMA for the first time, it will ask you to get a license for the [Gurobi Solver engine](http://www.gurobi.com/) it utilises for optimisation. Visit http://www.gurobi.com/downloads/licenses/license-center to acquire this license. Most academic users may want to click “Obtain a free university license”. Afterwards, copy and paste ```grbgetkey xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx``` in the **Getting Gurobi License File** dialog.
 <div align="center"><img src="https://github.com/fjug/MoMA/wiki/images/Getting_Gurobi_License_File_and_Desktop2.png" width="400"></div>
 After clicking ok, a console window may appear showing the installation progress. Finally, after installation succeeded, a window titled _MoMA configuration_ will appear. You may download an [example data set](MoMA Datasets) and follow the instructions in our [Quick user guide](Quick user guide) to learn how MoMA can be used.
 
