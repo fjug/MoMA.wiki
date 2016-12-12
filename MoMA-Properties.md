@@ -41,10 +41,13 @@ _Note: some additional parameters might show up in automatically created files. 
 
 **The user properties file**
 
-In case you would like to use a specific setting you can use the command line parameter '-p <file>' when starting MoMA. If you specify a valid file the console output will read like this:
+In case you would like to use a specific setting you can 
+- put a file called 'mmuser.properties' into a folder '.moma' in your home folder.
+- use the command line parameter '-p <file>' when starting MoMA. 
+If a file 'mouser.properties' (or the specified file) was found by MoMA, the console output will read like this:
 
 ```
-Loading user properties from: /Users/maxmustermann/mmuser.properties
+Loading user properties from: /Users/maxmustermann/.moma/mmuser.properties
  >> user properties loaded!
 ```
 
