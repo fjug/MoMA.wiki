@@ -141,6 +141,16 @@ The value set for `GUROBI_TIME_LIMIT ` defines the maximum time in seconds Gurob
 `GUROBI_MAX_OPTIMALITY_GAP` defines the maximal multiplier allowed before the optimization would stop. A value of '0.99' means that Gurobi would only stop if the energy of the best found solution is at most 1.99 times the currently best known lower bound (energy is at most about twice the one of the optimum).
 _Note: this value will overwrite the time limit and can cause Gurobi to solve significantly longer before terminating!_
 
+
+*** Defining the maximum time point for optimisation ***
+
+```
+OPTIMISATION_INTERVAL_LENGTH=-1
+```
+
+If this parameter is set to a value > 0, optimisation will only be done until this time point.
+
+
 ***Cell segment properties***
 
 ```
@@ -162,6 +172,21 @@ SIGMA_PRE_SEGMENTATION_Y=0.0
 ```
 
 Sigma's in x and y direction that are used for temporary gaussian smoothing of the raw images during GC center line detection (`SIGMA_GL_DETECTION_[X|Y]`) and during segmentation (hypothesis creation).
+
+***Export options***
+
+```
+EXPORT_USER_INPUTS=1
+EXPORT_DO_TRACK_EXPORT=1
+
+EXPORT_INCLUDE_HISTOGRAMS=1
+EXPORT_INCLUDE_PIXEL_INTENSITIES=1
+EXPORT_INCLUDE_COL_INTENSITY_SUMS=1
+EXPORT_INCLUDE_QUANTILES=1
+```
+
+The default configuration for the export of analysis results can be entered here. Activate a checkbox by entering a 1 behined the equal sign.
+
 
 ***Further questions?***
 Feel free to contact me (Florian Jug)!
