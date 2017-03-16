@@ -14,6 +14,7 @@ We would kindly ask you to give credit to the original authors.
   * Open your data in Fiji, e.g. by using the menu _File > Import > Image Sequence_. If a dialog opens, keep default parameters and click ok. 
   * Afterwards, click the menu _Image > HyperStacks > Stack to HyperStack_ . In the upcoming dialog, enter the number of colour channels and enter 1 for number of slices. Enter the initial number of slices divided by the number of colour channels as number of time points. E.g., for an initial number of 80 slices, this may look like this:
 <div align="center"><img src="https://github.com/fjug/MoMA/wiki/images/convert_to_hyperstack.png" width="200"></div>
+
 Afterwards, the image sequence should have to separate sliders allowing to scroll through time and channels.
   * Navigate to any channel and time point and start the plugin by clicking Fijis _Plugins > Registration > HyperStackReg_ menu entry. The chosen timepoint and channel will be used as initial reference for registration.
   * If you have a virtual stack opened, the plugin will ask you for a place on your disk and save all registered 
