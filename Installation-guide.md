@@ -25,7 +25,7 @@ Check the installation by clicking the menu _Plugins > MoMA > MoMA application_;
 
 When you run MoMA for the first time, it will ask you to get a license for the [Gurobi Solver engine](http://www.gurobi.com/) it utilises for optimisation. Visit http://www.gurobi.com/downloads/licenses/license-center to acquire this license. Most academic users may want to click “Obtain a free university license”. Afterwards, copy and paste ```grbgetkey xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx``` in the **Getting Gurobi License File** dialog.
 <div align="center"><img src="https://github.com/fjug/MoMA/wiki/images/Getting_Gurobi_License_File_and_Desktop2.png" width="400"></div>
-After clicking ok, a console window may appear showing the installation progress. Finally, after installation succeeded, a window titled _MoMA configuration_ will appear. You may download an [example data set](MoMA Datasets) and follow the instructions in our [Quick user guide](Quick user guide) to learn how MoMA can be used.
+After clicking ok, a console window may appear showing the installation progress. Finally, after installation succeeded, a window titled _MoMA configuration_ will appear. You may download an [example data set](MoMA-Datasets) and follow the instructions in our [Quick user guide](Quick-user-guide) to learn how MoMA can be used.
 
 # Installation of command line tools for MoMA
 The following procedures are not neccessary for running MoMA inside Fiji. These steps are only recommended to be performed by advanced users requiring command line functionality.
