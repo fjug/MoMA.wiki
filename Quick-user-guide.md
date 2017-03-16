@@ -13,8 +13,8 @@ After starting Fiji, run MoMA from the Fiji menu entry _Plugins > MoMA > MoMA Ap
 <div align="center"><img src="https://github.com/fjug/MoMA/wiki/images/moma_pipeline_config2.png" width="400"></div>
 
 After clicking _Ok_, MoMA will preprocess the images. The first step is image registration between time frames. The second step is extracting growth channels which will be listed and further processed afterwards. Both processes are fully automatic. If there are any issues with these steps, look here for detailed information:
-* [Image Registration](Image Registration) and
-* [Growth Channel Separation](Growth Channel Separation)
+* [Image Registration](Image-Registration) and
+* [Growth Channel Separation](Growth-Channel-Separation)
 
 After the growth channels are separated, MoMA will open a dialog where you can select the growth channel dataset to analyse:
 <div align="center"><img src="https://github.com/fjug/MoMA/wiki/images/moma_dataset_selection.png" width="300"></div>
