@@ -1,10 +1,10 @@
-In order to run MoMA from the command line, you need to follow the installation instructions here first: [Installation guide](Installation guide#installation-of-command-line-tools-for-moma)
+In order to run MoMA from the command line, you need to follow the installation instructions here first: [Installation guide](Installation-guide#installation-of-command-line-tools-for-moma)
 
 Afterwards, you can execute MoMA like this:
 ```
 $ java -jar MotherMachine_-0.10.0.jar -i /absolute/path/to/input/folder/ -c 2
 ```
-Please note, that _-i_ is a mandatory parameter followed by the input folder containing only a single growth channel splitted by the procedured introduced here: [Growth Channel Separation](Growth Channel Separation)
+Please note, that _-i_ is a mandatory parameter followed by the input folder containing only a single growth channel splitted by the procedured introduced here: [Growth Channel Separation](Growth-Channel-Separation)
 
 The _-c_ option followed by the number of color channels is mandatory as well.
 
@@ -16,7 +16,6 @@ $ java -jar MotherMachine_-0.10.0.jar -help
 usage: ... [-p props-file] -i in-folder [-o out-folder] -c <num-channels>
            [-cmin start-channel-ids] [-tmin idx] [-tmax idx] [-orange
            num-frames] [-headless]
- -c,--channels <arg>         number of channels to be loaded and analyzed.
  -cmin,--min_channel <arg>   the smallest channel index (usually 0 or 1,
                              default is 1).
  -h,--headless               start without user interface (note:
