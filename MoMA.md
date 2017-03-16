@@ -1,27 +1,23 @@
-This page explains the user interface of MoMA. If you want to learn how to install MoMA, you are referred to the [Installation guide](Installation guide). If you want to learn how MoMAs input data needs to be organised, and how MoMA can be run, you are referred to our [Quick user guide](Quick user guide).
+This page explains the user interface of MoMA. If you want to learn how to install MoMA, you are referred to the [Installation guide](Installation-guide). If you want to learn how MoMAs input data needs to be organised, and how MoMA can be run, you are referred to our [Quick user guide](Quick-user-guide).
 
 ## Starting MoMA
-If you run MoMA using the procedure introduced in the [Quick user guide](Quick user guide), you select a data set to analyse from a dialog.
-
-Alternatively, you can open an image sequence in Fiji showing a single growth channel by just dragging and droping the folder containing the images on Fijis status bar. Then, use the _Image > Hyperstacks > Stack to Hyperstack_ menu to enter the correct number of channels and frames. Afterwards, just run MoMA using the _Plugins > MoMA > SingleSteps > Apply MoMA to current image_ menu entry.
+If you run MoMA using the procedure introduced in the [Quick user guide](Quick-user-guide), you select a data set to analyse from a dialog. You may also just open a single tif file in Fiji containing the time sequence of a single growth channel and run the menu _Plugins > MoMA > Components > Apply MoMA to current image_ entry. Alternatively, you can open an image sequence in Fiji showing a single growth channel by just dragging and droping the folder containing the images on Fijis status bar. Then, use the _Image > Hyperstacks > Stack to Hyperstack_ menu to enter the correct number of channels and frames. Afterwards, just run MoMA using the _Plugins > MoMA > Components > Apply MoMA to current image_ menu entry.
 
 Furthermore, you can run MoMA from the command line as explained here:
-[Running MoMA from the command line](Running MoMA from the command line)
+[Running MoMA from the command line](Running-MoMA-from-the-command-line)
 
 ## The MoMA user interface
 After MoMA launched, you will see MoMAs main window:
-![MoMA main window](images/MoMA_gui.png)
+![MoMA main window](images/MoMA_gui2.png)
 
 Main user interface elements are:
  * Three image viewers that show three consecutive time points.
- * A time slider which can be used to navigate through the time series. (_Hint:_ press `t` to focus on the slider, then use the cursor keys to navigate back and forth in time!)
+ * A time slider which can be used to navigate through the time series. (_Hint:_ use the cursor keys to navigate back and forth in time!)
  * A range slider (green) to select an optimization range. This feature becomes handy if a very long time series has been loaded. When the _Optimize_ button is clicked, only the time points chosen by this slider will be tracked (find some additional details below in subsection 'leveraged editing').
  * The _Optimize_ button starts the segmentation and tracking pipeline. Results will automatically be visualized.
  * The _Restart_ button resets MoMA's tracking.
  * The _Export HTML_ and _Export Data_ buttons allow to save analysis results.
- * At the very top, there are two additional tabs.
-   * The _Cell Counting_ tab gives an overview on how many cells and cell divisions have been detected throughout the dataset.
-   * The _Detailed Data View_ allows a closer look at the image intensities along the wiggly green line shown in the image of time point _t_. It also shows which segment hypotheses exist for this time point.
+ * At the very top, there is an additional tab: The _Detailed Data View_ allows a closer look at the image intensities along the wiggly green line shown in the image of time point _t_. It also shows which segment hypotheses exist for this time point.
 
 ### Leveraged Editing
 Once the tracking is performed (_Optimize_ button has been clicked), MoMA will show segmented cells within the image viewers (see sample image above). Cell assignments between time points are shown in blue. Cell divisions are shown in orange, cell exits in red.
@@ -37,11 +33,11 @@ In case you find a tracking error, you can interact with the visualised tracking
 
 | Shortcut | Function                        | Shortcut          | Function                        |
 |----------|---------------------------------|-------------------|---------------------------------|
-| t	   | Focus on time slider            | a                 | Show Cell Counting Panel        |
 | r        | Reset optimization (tracking)   | s                 | Show Segm. & Assignment Panel   |
 | o        | (continue to) Optimize          | d                 | Show Detailed Data Panel        |
 | v        | Switch channel to show at _t_   | b                 | Toggle show segment annotations |
 | ?,[0-9]  | I see ... cells!                | e                 | Export data...                  |
+| a        | Press '<--all' button           |                   |                                 |
 
 ## Keyboard + Mouse
 
