@@ -4,9 +4,9 @@ is a user friendly application for tracking rod-shaped bacteria grown in a Mothe
 ![MoMA logo](https://github.com/fjug/MoMA/wiki/images/MoMA_logo.png)
 
 To get started, read our 
-* **[Installation guide](Installation guide)**
-* **[Quick user guide](Quick user guide)**
+* **[Installation guide](Installation-guide)**
+* **[Quick user guide](Quick-user-guide)**
 
 and download
-* **[Example Datasets](MoMA Datasets)**
-* **[Tutorial Movies](MoMA Movies)**
+* **[Example Datasets](MoMA-Datasets)**
+* **[Tutorial Movies](MoMA-Movies)**
