@@ -2,7 +2,7 @@ In order to run MoMA from the command line, you need to follow the installation 
 
 Afterwards, you can execute MoMA like this:
 ```
-$ java -jar MotherMachine_-0.10.0.jar -i /absolute/path/to/input/folder/ -c 2
+$ java -jar MotherMachine_-0.10.0.jar -i /absolute/path/to/input/folder/
 ```
 Please note, that _-i_ is a mandatory parameter followed by the input folder containing only a single growth channel splitted by the procedured introduced here: [Growth Channel Separation](Growth-Channel-Separation)
 
