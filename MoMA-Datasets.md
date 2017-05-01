@@ -2,7 +2,7 @@ The following example data set is available for download to show for which kind 
 
 # Example data for running the MoMA application
 Download [MoMA example dataset](datasets/MoMA_preproc_example.tar.gz) (10 time points, 2 channels, raw data, 33MB) 
-* Unpack this archive and enter the folder location in the dialog when running the MoMA application, as explained in the [Quick user guide](Quick user guide)
+* Unpack this archive and enter the folder location in the dialog when running the MoMA application, as explained in the [Quick user guide](Quick-user-guide)
 
 NB: we intentionally provide a dataset which is tilted to illustrate how `moma_preprocess` straightens the growth channels orientation.
 
