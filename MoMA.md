@@ -37,7 +37,7 @@ In case you find a tracking error, you can interact with the visualised tracking
 | o        | (continue to) Optimize          | d                 | Show Detailed Data Panel        |
 | v        | Switch channel to show at _t_   | b                 | Toggle show segment annotations |
 | ?,[0-9]  | I see ... cells!                | e                 | Export data...                  |
-| a        | Press '<--all' button           |                   |                                 |
+| a        | Press '<--all' button           | g                 | Go to end of optimization range |
 
 ## Keyboard + Mouse
 
