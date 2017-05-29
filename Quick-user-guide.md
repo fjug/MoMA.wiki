@@ -4,6 +4,9 @@ This quick user guide gives short instructions on how to run the MoMA Fiji plugi
 We assume your microscope acquired a series of images showing the mother machine as a time series, e.g. looking like this:
 <div align="center"><img src="https://github.com/fjug/MoMA/wiki/images/example_raw_frame_SMALL.png" width="500"></div>
 
+
+If you use fluorescence imaging, read our notes on [Preprocessing Fluorescence Images](Preprocessing-Fluorescence-Images).<div align="center"><img src="images/example_fluo.png" width="500"></div>
+
 Either the images are saved as image stack in .tif format. If not, MoMA expects a folder of 2D images, one image file per time frame. If you acquired two colour channels, there should be two image files per time point. The files should all be located in one folder. Filenames should contain the sequence _tx_cy.tif, where x corresponds to the time frame number and y corresponds to the channel number. Both, x and y must include leading zeros so that the numbers always have 4 digits. An example folder would look like this:
 <div align="center"><img src="https://github.com/fjug/MoMA/wiki/images/moma_data_preparation.png" width="500"></div>
 
