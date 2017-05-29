@@ -1,5 +1,3 @@
-# Preprocessing fluorescence image data
-
 This page describes how to analyze fluorescence image data in MoMA. If your data looks anything like this image, please read the following instructions.
 
 ![example fluorescence image](images/example_fluo.png)
