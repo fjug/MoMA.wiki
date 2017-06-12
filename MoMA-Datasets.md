@@ -9,7 +9,5 @@ Download..
 
 Unpack the archive and enter the folder location in the dialog when running the MoMA application, as explained in the [Quick user guide](Quick-user-guide)
 
-<!--
 # Example of preprocessing from the command line
  * [raw Micro-Manager dataset](datasets/) ()
--->
