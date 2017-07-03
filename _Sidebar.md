@@ -8,9 +8,9 @@
     * [Preprocessing From The Command Line](Preprocessing-From-The-Command-Line)
 	* [Preprocessing Fluorescence Images](Preprocessing-Fluorescence-Images)
   * [**MoMA**](MoMA)
-    * [FAQ](FAQ)
     * [Running MoMA from the command line](Running-MoMA-from-the-command-line)
     * [The Properties File](MoMA-Properties)
+    * [FAQ](FAQ)
   * [Post-processing](Post-processing)
 
 **Supplements**
