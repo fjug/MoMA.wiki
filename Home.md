@@ -17,4 +17,4 @@ and download
 
 ---
 
-Interested in getting a first-hand introduction? A [workshop on MoMA](http://vannimwegenlab.github.io/MoMA_workshop_1/) will be held at the Biozentrum (Basel, Switzerland) on May 2-3 2017.
+Interested in getting a first-hand introduction? A [workshop on MoMA](http://vannimwegenlab.github.io/MoMA_workshop_1/) was held at the Biozentrum (Basel, Switzerland) on May 2-3 2017.
