@@ -1,5 +1,5 @@
 # MoMA, the **Mo**ther **M**achine **A**nalyzer, 
-is a user friendly application for tracking rod-shaped bacteria grown in a Mother Machine, a microfluidic device to study bacteria in well-controlled environment.
+is a user friendly image analysis application for tracking rod-shaped bacteria grown in a Mother Machine, a microfluidic device to study bacteria in well-controlled environment.
 
 <br><br>
 
